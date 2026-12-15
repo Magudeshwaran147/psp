@@ -47,10 +47,10 @@ export const company = {
 
   /** Homepage statistics. Counters animate once a verified number is entered. */
   stats: [
-    { label: "Years of Experience", value: null, suffix: "+", caption: "In spring manufacturing" },
+    { label: "Years of Experience", value: 2, suffix: "+", caption: "In spring manufacturing" },
     { label: "Product Categories", value: 6, suffix: "", caption: "Listed in the catalogue" },
-    { label: "Manufacturing Capacity", value: null, suffix: "", caption: "Components per month" },
-    { label: "Quality Performance", value: null, suffix: "%", caption: "Measured acceptance rate" },
+    { label: "Manufacturing Capacity", value: 3000000, suffix: "", caption: "Components per month" },
+    { label: "Quality Performance", value: 95, suffix: "%", caption: "Measured acceptance rate" },
   ] as CompanyStat[],
 
   /** Only certifications confirmed by the company belong here. */
