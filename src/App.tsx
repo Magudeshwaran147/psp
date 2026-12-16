@@ -35,6 +35,9 @@ import RequestQuotePage from "./routes/request-quote";
 import PrivacyPolicyPage from "./routes/privacy-policy";
 import TermsPage from "./routes/terms";
 
+// Theme Toggle
+import { ThemeToggle } from "@/components/common/ThemeToggle";
+
 // Styles
 import "./styles.css";
 
@@ -95,7 +98,11 @@ function ESGPage() {
     },
   };
 
-  const currentPage = esgPages[location.pathname] || esgPages["/esg"];
+  const currentPage = esgPages[location.pathname] ?? {
+    title: "  ",
+    description:
+      " ",
+  };
 
   return (
     <section className="min-h-[60vh] bg-background px-5 py-20 sm:py-28">
@@ -140,6 +147,9 @@ function Layout() {
       {/* Navbar */}
       <Navbar />
 
+      {/* Fixed Light / Dark Mode Toggle */}
+      <ThemeToggle />
+
       {/* Main Page Content */}
       <motion.main
         id="main"
@@ -148,9 +158,9 @@ function Layout() {
           firstRender.current || reduced
             ? false
             : {
-                opacity: 0,
-                y: 14,
-              }
+              opacity: 0,
+              y: 14,
+            }
         }
         animate={{
           opacity: 1,
@@ -177,7 +187,7 @@ function Layout() {
 export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <BrowserRouter>
+      <BrowserRouter basename="/psp">
         <Routes>
           {/* Shared Website Layout */}
           <Route element={<Layout />}>

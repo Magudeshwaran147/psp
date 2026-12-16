@@ -89,7 +89,8 @@ export function ESGPolicy() {
           type="button"
           onClick={() => setShowPolicies((prev) => !prev)}
           aria-expanded={showPolicies}
-          className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 hover:text-blue-600"
+          //className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 hover:text-blue-600"
+          className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-medium text-foreground transition-colors hover:bg-muted hover:text-primary"
         >
           <span className="flex items-center gap-2">
             <FileText size={16} />
@@ -112,7 +113,8 @@ export function ESGPolicy() {
               animate={{ opacity: 1, height: "auto", y: 0 }}
               exit={{ opacity: 0, height: 0, y: -5 }}
               transition={{ duration: 0.25, ease: "easeInOut" }}
-              className="overflow-hidden border-t border-slate-100 bg-slate-50"
+              //className="overflow-hidden border-t border-slate-100 bg-slate-50"
+              className="overflow-hidden border-t border-border bg-card"
             >
               <div className="py-2">
                 {policyDocuments.map((policy, index) => (
@@ -126,12 +128,14 @@ export function ESGPolicy() {
                       delay: index * 0.05,
                     }}
                     onClick={() => setSelectedPolicy(policy)}
-                    className="flex w-full items-center justify-between gap-3 px-5 py-3 text-left text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-600"
+                    //className="flex w-full items-center justify-between gap-3 px-5 py-3 text-left text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-600"
+                    className="flex w-full items-center justify-between gap-3 px-5 py-3 text-left text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-primary"
                   >
                     <span className="flex items-center gap-2">
                       <FileText
                         size={15}
-                        className="shrink-0 text-blue-500"
+                        //className="shrink-0 text-blue-500"
+                        className="shrink-0 text-primary"
                       />
                       {policy.name}
                     </span>

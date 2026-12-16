@@ -96,7 +96,7 @@ export function ProductionSection() {
           className="bg-grid absolute inset-0 mask-[radial-gradient(ellipse_at_center,black_10%,transparent_75%)]"
           aria-hidden="true"
         />
-
+    
         <div
           className="absolute left-1/2 top-1/2 h-[40rem] w-[40rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-[140px]"
           aria-hidden="true"
@@ -104,7 +104,7 @@ export function ProductionSection() {
 
 
 
-        <div className="absolute inset-y-0 right-0 w-full lg:w-[70%]">
+        <div className="absolute inset-y-0 -left-[0%] w-[0%] lg:-left-[0%] lg:w-[130%]">
           <SpringProduction
             progress={progress}
             className="absolute inset-0"
